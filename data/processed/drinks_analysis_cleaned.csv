@@ -1,0 +1,393 @@
+item_name,brand,category,serving_size,calories,fat_g,carbs_g,fiber_g,sugars_g,protein_g
+Coca-Cola Classic (Small),McDonald's,Beverages,16 fl oz cup,140.0,0.0,39.0,0.0,39.0,0.0
+Coca-Cola Classic (Medium),McDonald's,Beverages,21 fl oz cup,200.0,0.0,55.0,0.0,55.0,0.0
+Coca-Cola Classic (Large),McDonald's,Beverages,30 fl oz cup,280.0,0.0,76.0,0.0,76.0,0.0
+Coca-Cola Classic (Child),McDonald's,Beverages,12 fl oz cup,100.0,0.0,28.0,0.0,28.0,0.0
+Diet Coke (Small),McDonald's,Beverages,16 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Diet Coke (Medium),McDonald's,Beverages,21 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Diet Coke (Large),McDonald's,Beverages,30 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Diet Coke (Child),McDonald's,Beverages,12 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Dr Pepper (Small),McDonald's,Beverages,16 fl oz cup,140.0,0.0,37.0,0.0,35.0,0.0
+Dr Pepper (Medium),McDonald's,Beverages,21 fl oz cup,190.0,0.0,53.0,0.0,51.0,0.0
+Dr Pepper (Large),McDonald's,Beverages,30 fl oz cup,270.0,0.0,72.0,0.0,70.0,0.0
+Dr Pepper (Child),McDonald's,Beverages,12 fl oz cup,100.0,0.0,27.0,0.0,26.0,0.0
+Diet Dr Pepper (Small),McDonald's,Beverages,16 fl oz cup,0.0,0.0,0.0,0.0,0.0,2.0
+Diet Dr Pepper (Medium),McDonald's,Beverages,21 fl oz cup,0.0,0.0,0.0,0.0,0.0,3.0
+Diet Dr Pepper (Large),McDonald's,Beverages,30 fl oz cup,0.0,0.0,0.0,0.0,0.0,4.0
+Diet Dr Pepper (Child),McDonald's,Beverages,12 fl oz cup,0.0,0.0,0.0,0.0,0.0,1.0
+Sprite (Small),McDonald's,Beverages,16 fl oz cup,140.0,0.0,37.0,0.0,37.0,0.0
+Sprite (Medium),McDonald's,Beverages,21 fl oz cup,200.0,0.0,54.0,0.0,54.0,0.0
+Sprite (Large),McDonald's,Beverages,30 fl oz cup,280.0,0.0,74.0,0.0,74.0,0.0
+Sprite (Child),McDonald's,Beverages,12 fl oz cup,100.0,0.0,27.0,0.0,27.0,0.0
+1% Low Fat Milk Jug,McDonald's,Beverages,1 carton (236 ml),100.0,2.5,12.0,0.0,12.0,8.0
+Fat Free Chocolate Milk Jug,McDonald's,Beverages,1 carton (236 ml),130.0,0.0,23.0,1.0,22.0,9.0
+Minute Maid 100% Apple Juice Box,McDonald's,Beverages,6 fl oz (177 ml),80.0,0.0,21.0,0.0,19.0,0.0
+Minute Maid Orange Juice (Small),McDonald's,Beverages,12 fl oz cup,150.0,0.0,34.0,0.0,30.0,2.0
+Minute Maid Orange Juice (Medium),McDonald's,Beverages,16 fl oz cup,190.0,0.0,44.0,0.0,39.0,3.0
+Minute Maid Orange Juice (Large),McDonald's,Beverages,22 fl oz cup,280.0,0.0,65.0,0.0,58.0,4.0
+Dasani Water Bottle,McDonald's,Beverages,16.9 fl oz,0.0,0.0,0.0,0.0,0.0,0.0
+Iced Tea (Small),McDonald's,Coffee & Tea,16 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Iced Tea (Medium),McDonald's,Coffee & Tea,21 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Iced Tea (Large),McDonald's,Coffee & Tea,30 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Iced Tea (Child),McDonald's,Coffee & Tea,12 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Sweet Tea (Small),McDonald's,Coffee & Tea,16 fl oz cup,150.0,0.0,36.0,0.0,36.0,1.0
+Sweet Tea (Medium),McDonald's,Coffee & Tea,21 fl oz cup,180.0,0.0,45.0,0.0,45.0,1.0
+Sweet Tea (Large),McDonald's,Coffee & Tea,30 fl oz cup,220.0,0.0,54.0,0.0,54.0,1.0
+Sweet Tea (Child),McDonald's,Coffee & Tea,12 fl oz cup,110.0,0.0,27.0,0.0,27.0,0.0
+Coffee (Small),McDonald's,Coffee & Tea,12 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Coffee (Medium),McDonald's,Coffee & Tea,16 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Coffee (Large),McDonald's,Coffee & Tea,16 fl oz cup,0.0,0.0,0.0,0.0,0.0,0.0
+Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,170.0,9.0,15.0,1.0,12.0,9.0
+Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,210.0,10.0,18.0,1.0,15.0,11.0
+Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,280.0,14.0,24.0,1.0,20.0,15.0
+Caramel Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,270.0,9.0,40.0,1.0,38.0,9.0
+Caramel Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,340.0,10.0,50.0,1.0,48.0,11.0
+Caramel Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,430.0,14.0,62.0,1.0,59.0,15.0
+Hazelnut Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,270.0,9.0,40.0,1.0,38.0,9.0
+Hazelnut Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,330.0,10.0,50.0,1.0,47.0,11.0
+Hazelnut Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,430.0,14.0,62.0,1.0,58.0,15.0
+French Vanilla Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,260.0,9.0,38.0,1.0,36.0,9.0
+French Vanilla Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,330.0,10.0,48.0,1.0,45.0,11.0
+French Vanilla Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,420.0,14.0,60.0,1.0,56.0,15.0
+Latte with Sugar Free French Vanilla Syrup (Small),McDonald's,Coffee & Tea,12 fl oz cup,210.0,9.0,24.0,1.0,12.0,9.0
+Latte with Sugar Free French Vanilla Syrup (Medium),McDonald's,Coffee & Tea,16 fl oz cup,260.0,10.0,29.0,1.0,15.0,12.0
+Latte with Sugar Free French Vanilla Syrup (Large),McDonald's,Coffee & Tea,20 fl oz cup,330.0,14.0,37.0,2.0,20.0,15.0
+Nonfat Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,100.0,0.0,15.0,1.0,13.0,10.0
+Nonfat Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,130.0,0.0,19.0,1.0,16.0,12.0
+Nonfat Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,170.0,0.5,25.0,1.0,21.0,16.0
+Nonfat Caramel Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,200.0,0.0,41.0,1.0,39.0,10.0
+Nonfat Caramel Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,250.0,0.0,51.0,1.0,48.0,12.0
+Nonfat Caramel Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,310.0,0.5,63.0,1.0,59.0,16.0
+Nonfat Hazelnut Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,200.0,0.0,40.0,1.0,38.0,10.0
+Nonfat Hazelnut Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,250.0,0.0,51.0,1.0,48.0,12.0
+Nonfat Hazelnut Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,310.0,0.5,63.0,1.0,59.0,16.0
+Nonfat French Vanilla Latte (Small),McDonald's,Coffee & Tea,12 fl oz cup,190.0,0.0,39.0,1.0,37.0,10.0
+Nonfat French Vanilla Latte (Medium),McDonald's,Coffee & Tea,16 fl oz cup,240.0,0.0,49.0,1.0,46.0,12.0
+Nonfat French Vanilla Latte (Large),McDonald's,Coffee & Tea,20 fl oz cup,300.0,0.5,60.0,1.0,56.0,16.0
+Nonfat Latte with Sugar Free French Vanilla Syrup (Small),McDonald's,Coffee & Tea,12 fl oz cup,140.0,0.0,24.0,1.0,13.0,10.0
+Nonfat Latte with Sugar Free French Vanilla Syrup (Medium),McDonald's,Coffee & Tea,16 fl oz cup,170.0,0.0,30.0,1.0,16.0,12.0
+Nonfat Latte with Sugar Free French Vanilla Syrup (Large),McDonald's,Coffee & Tea,20 fl oz cup,220.0,0.5,38.0,2.0,21.0,16.0
+Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,340.0,11.0,49.0,2.0,42.0,10.0
+Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,410.0,14.0,60.0,2.0,53.0,13.0
+Mocha (Large),McDonald's,Coffee & Tea,20 fl oz cup,500.0,17.0,72.0,2.0,63.0,16.0
+Mocha with Nonfat Milk (Small),McDonald's,Coffee & Tea,12 fl oz cup,270.0,3.5,49.0,2.0,43.0,11.0
+Mocha with Nonfat Milk (Medium),McDonald's,Coffee & Tea,16 fl oz cup,330.0,3.5,60.0,2.0,53.0,13.0
+Mocha with Nonfat Milk (Large),McDonald's,Coffee & Tea,20 fl oz cup,390.0,4.0,73.0,2.0,64.0,17.0
+Caramel Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,320.0,11.0,45.0,1.0,40.0,10.0
+Caramel Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,390.0,14.0,55.0,1.0,50.0,12.0
+Caramel Mocha (Large),McDonald's,Coffee & Tea,20 fl oz cup,480.0,17.0,66.0,1.0,60.0,16.0
+Nonfat Caramel Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,250.0,3.5,45.0,1.0,41.0,10.0
+Nonfat Caramel Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,310.0,3.5,56.0,1.0,51.0,13.0
+Nonfat Caramel Mocha (Large),McDonald's,Coffee & Tea,20 fl oz cup,370.0,3.5,67.0,1.0,61.0,17.0
+Hot Chocolate (Small),McDonald's,Coffee & Tea,12 fl oz cup,360.0,13.0,50.0,1.0,45.0,11.0
+Hot Chocolate (Medium),McDonald's,Coffee & Tea,16 fl oz cup,440.0,16.0,61.0,1.0,56.0,14.0
+Hot Chocolate (Large),McDonald's,Coffee & Tea,20 fl oz cup,540.0,20.0,73.0,1.0,68.0,17.0
+Hot Chocolate with Nonfat Milk (Small),McDonald's,Coffee & Tea,12 fl oz cup,280.0,3.5,50.0,1.0,46.0,12.0
+Hot Chocolate with Nonfat Milk (Medium),McDonald's,Coffee & Tea,16 fl oz cup,340.0,3.5,61.0,1.0,57.0,14.0
+Hot Chocolate with Nonfat Milk (Large),McDonald's,Coffee & Tea,20 fl oz cup,400.0,3.5,74.0,1.0,69.0,19.0
+Regular Iced Coffee (Small),McDonald's,Coffee & Tea,16 fl oz cup,140.0,4.5,23.0,0.0,22.0,1.0
+Regular Iced Coffee (Medium),McDonald's,Coffee & Tea,22 fl oz cup,190.0,7.0,31.0,0.0,30.0,1.0
+Regular Iced Coffee (Large),McDonald's,Coffee & Tea,32 fl oz cup,270.0,9.0,47.0,0.0,45.0,2.0
+Caramel Iced Coffee (Small),McDonald's,Coffee & Tea,16 fl oz cup,130.0,4.5,22.0,0.0,21.0,1.0
+Caramel Iced Coffee (Medium),McDonald's,Coffee & Tea,22 fl oz cup,180.0,7.0,29.0,0.0,28.0,1.0
+Caramel Iced Coffee (Large),McDonald's,Coffee & Tea,32 fl oz cup,260.0,9.0,43.0,0.0,42.0,2.0
+Hazelnut Iced Coffee (Small),McDonald's,Coffee & Tea,16 fl oz cup,130.0,4.5,21.0,0.0,20.0,1.0
+Hazelnut Iced Coffee (Medium),McDonald's,Coffee & Tea,22 fl oz cup,180.0,7.0,29.0,0.0,28.0,1.0
+Hazelnut Iced Coffee (Large),McDonald's,Coffee & Tea,32 fl oz cup,250.0,9.0,43.0,0.0,41.0,2.0
+French Vanilla Iced Coffee (Small),McDonald's,Coffee & Tea,16 fl oz cup,120.0,4.5,20.0,0.0,19.0,1.0
+French Vanilla Iced Coffee (Medium),McDonald's,Coffee & Tea,22 fl oz cup,170.0,7.0,27.0,0.0,26.0,1.0
+French Vanilla Iced Coffee (Large),McDonald's,Coffee & Tea,32 fl oz cup,240.0,9.0,41.0,0.0,39.0,2.0
+Iced Coffee with Sugar Free French Vanilla Syrup (Small),McDonald's,Coffee & Tea,16 fl oz cup,80.0,4.5,9.0,0.0,1.0,1.0
+Iced Coffee with Sugar Free French Vanilla Syrup (Medium),McDonald's,Coffee & Tea,22 fl oz cup,120.0,7.0,12.0,0.0,2.0,1.0
+Iced Coffee with Sugar Free French Vanilla Syrup (Large),McDonald's,Coffee & Tea,32 fl oz cup,160.0,9.0,18.0,0.0,2.0,2.0
+Iced Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,290.0,11.0,41.0,1.0,34.0,8.0
+Iced Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,350.0,13.0,50.0,1.0,43.0,9.0
+Iced Mocha (Large),McDonald's,Coffee & Tea,22 fl oz cup,480.0,16.0,70.0,2.0,62.0,14.0
+Iced Mocha with Nonfat Milk (Small),McDonald's,Coffee & Tea,12 fl oz cup,240.0,5.0,41.0,1.0,35.0,8.0
+Iced Mocha with Nonfat Milk (Medium),McDonald's,Coffee & Tea,16 fl oz cup,290.0,5.0,50.0,1.0,43.0,10.0
+Iced Mocha with Nonfat Milk (Large),McDonald's,Coffee & Tea,22 fl oz cup,390.0,6.0,71.0,2.0,62.0,14.0
+Iced Caramel Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,280.0,11.0,38.0,0.0,33.0,8.0
+Iced Caramel Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,340.0,13.0,46.0,1.0,41.0,9.0
+Iced Caramel Mocha (Large),McDonald's,Coffee & Tea,22 fl oz cup,460.0,16.0,65.0,1.0,59.0,13.0
+Iced Nonfat Caramel Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,230.0,5.0,38.0,0.0,33.0,8.0
+Iced Nonfat Caramel Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,270.0,5.0,47.0,1.0,41.0,10.0
+Iced Nonfat Caramel Mocha (Large),McDonald's,Coffee & Tea,22 fl oz cup,370.0,6.0,65.0,1.0,59.0,14.0
+Frappé Mocha (Small),McDonald's,Coffee & Tea,12 fl oz cup,450.0,18.0,65.0,1.0,57.0,7.0
+Frappé Mocha (Medium),McDonald's,Coffee & Tea,16 fl oz cup,550.0,22.0,80.0,1.0,71.0,9.0
+Frappé Mocha (Large),McDonald's,Coffee & Tea,22 fl oz cup,670.0,26.0,98.0,1.0,88.0,11.0
+Frappé Caramel (Small),McDonald's,Coffee & Tea,12 fl oz cup,450.0,19.0,64.0,0.0,57.0,7.0
+Frappé Caramel (Medium),McDonald's,Coffee & Tea,16 fl oz cup,550.0,23.0,79.0,0.0,71.0,9.0
+Frappé Caramel (Large),McDonald's,Coffee & Tea,22 fl oz cup,670.0,27.0,96.0,0.0,88.0,11.0
+Frappé Chocolate Chip (Small),McDonald's,Coffee & Tea,12 fl oz cup,530.0,23.0,76.0,1.0,67.0,8.0
+Frappé Chocolate Chip (Medium),McDonald's,Coffee & Tea,16 fl oz cup,630.0,26.0,91.0,1.0,81.0,9.0
+Frappé Chocolate Chip (Large),McDonald's,Coffee & Tea,22 fl oz cup,760.0,31.0,111.0,1.0,99.0,12.0
+Blueberry Pomegranate Smoothie (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,220.0,0.5,50.0,3.0,44.0,2.0
+Blueberry Pomegranate Smoothie (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,260.0,1.0,62.0,4.0,54.0,3.0
+Blueberry Pomegranate Smoothie (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,340.0,1.0,79.0,5.0,70.0,4.0
+Strawberry Banana Smoothie (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,210.0,0.5,47.0,3.0,44.0,3.0
+Strawberry Banana Smoothie (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,250.0,1.0,58.0,3.0,54.0,4.0
+Strawberry Banana Smoothie (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,330.0,1.0,74.0,4.0,70.0,5.0
+Mango Pineapple Smoothie (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,210.0,0.5,50.0,1.0,46.0,2.0
+Mango Pineapple Smoothie (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,260.0,1.0,61.0,1.0,56.0,3.0
+Mango Pineapple Smoothie (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,340.0,1.0,78.0,2.0,72.0,4.0
+Vanilla Shake (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,530.0,15.0,86.0,0.0,63.0,11.0
+Vanilla Shake (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,660.0,19.0,109.0,0.0,81.0,14.0
+Vanilla Shake (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,820.0,23.0,135.0,0.0,101.0,18.0
+Strawberry Shake (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,550.0,16.0,90.0,0.0,79.0,12.0
+Strawberry Shake (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,690.0,20.0,114.0,0.0,100.0,15.0
+Strawberry Shake (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,850.0,24.0,140.0,0.0,123.0,18.0
+Chocolate Shake (Small),McDonald's,Smoothies & Shakes,12 fl oz cup,560.0,16.0,91.0,1.0,77.0,12.0
+Chocolate Shake (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,700.0,20.0,114.0,2.0,97.0,15.0
+Chocolate Shake (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,850.0,23.0,141.0,2.0,120.0,19.0
+Shamrock Shake (Medium),McDonald's,Smoothies & Shakes,16 fl oz cup,660.0,19.0,109.0,0.0,93.0,14.0
+Shamrock Shake (Large),McDonald's,Smoothies & Shakes,22 fl oz cup,820.0,23.0,135.0,0.0,115.0,18.0
+McFlurry with M&M’s Candies (Small),McDonald's,Smoothies & Shakes,10.9 oz (310 g),650.0,23.0,96.0,1.0,89.0,13.0
+McFlurry with M&M’s Candies (Medium),McDonald's,Smoothies & Shakes,16.2 oz (460 g),930.0,33.0,139.0,2.0,128.0,20.0
+McFlurry with M&M’s Candies (Snack),McDonald's,Smoothies & Shakes,7.3 oz (207 g),430.0,15.0,64.0,1.0,59.0,9.0
+McFlurry with Oreo Cookies (Small),McDonald's,Smoothies & Shakes,10.1 oz (285 g),510.0,17.0,80.0,1.0,64.0,12.0
+McFlurry with Oreo Cookies (Medium),McDonald's,Smoothies & Shakes,13.4 oz (381 g),690.0,23.0,106.0,1.0,85.0,15.0
+McFlurry with Oreo Cookies (Snack),McDonald's,Smoothies & Shakes,6.7 oz (190 g),340.0,11.0,53.0,1.0,43.0,8.0
+McFlurry with Reese's Peanut Butter Cups (Medium),McDonald's,Smoothies & Shakes,14.2 oz (403 g),810.0,32.0,114.0,2.0,103.0,21.0
+McFlurry with Reese's Peanut Butter Cups (Snack),McDonald's,Smoothies & Shakes,7.1 oz (202 g),410.0,16.0,57.0,1.0,51.0,10.0
+Brewed Coffee,Starbucks,Coffee,Short,3.0,0.1,5.0,0.0,0.0,0.3
+Brewed Coffee,Starbucks,Coffee,Tall,4.0,0.1,10.0,0.0,0.0,0.5
+Brewed Coffee,Starbucks,Coffee,Grande,5.0,0.1,10.0,0.0,0.0,1.0
+Brewed Coffee,Starbucks,Coffee,Venti,5.0,0.1,10.0,0.0,0.0,1.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Short Nonfat Milk,70.0,0.1,75.0,0.0,9.0,6.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,2% Milk,100.0,3.5,85.0,0.0,9.0,6.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Soymilk,70.0,2.5,65.0,1.0,4.0,5.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Tall Nonfat Milk,100.0,0.2,120.0,0.0,14.0,10.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,2% Milk,150.0,6.0,135.0,0.0,14.0,10.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Soymilk,110.0,4.5,105.0,1.0,6.0,8.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Grande Nonfat Milk,130.0,0.3,150.0,0.0,18.0,13.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,2% Milk,190.0,7.0,170.0,0.0,17.0,12.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Soymilk,150.0,5.0,130.0,1.0,8.0,10.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Venti Nonfat Milk,170.0,0.4,190.0,0.0,23.0,16.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,2% Milk,240.0,9.0,220.0,0.0,22.0,16.0
+Caffè Latte,Starbucks,Classic Espresso Drinks,Soymilk,190.0,7.0,170.0,2.0,11.0,13.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Short Nonfat Milk,110.0,1.5,60.0,1.0,17.0,7.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,2% Milk,130.0,4.0,70.0,1.0,17.0,6.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Soymilk,110.0,3.5,55.0,2.0,13.0,6.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Tall Nonfat Milk,170.0,2.0,100.0,1.0,27.0,10.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,2% Milk,200.0,6.0,115.0,1.0,26.0,10.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Soymilk,180.0,5.0,85.0,2.0,20.0,9.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Grande Nonfat Milk,220.0,2.5,125.0,2.0,34.0,13.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,2% Milk,260.0,8.0,140.0,2.0,34.0,13.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Soymilk,230.0,7.0,105.0,3.0,26.0,11.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Venti Nonfat Milk,280.0,3.0,160.0,2.0,44.0,17.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,2% Milk,340.0,11.0,180.0,2.0,43.0,17.0
+Caffè Mocha (Without Whipped Cream),Starbucks,Classic Espresso Drinks,Soymilk,290.0,9.0,140.0,4.0,33.0,14.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Short Nonfat Milk,100.0,0.1,70.0,0.0,18.0,6.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,2% Milk,130.0,3.5,80.0,0.0,17.0,6.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Soymilk,110.0,2.5,60.0,1.0,13.0,5.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Tall Nonfat Milk,150.0,0.2,110.0,0.0,27.0,9.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,2% Milk,200.0,5.0,125.0,0.0,27.0,9.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Soymilk,160.0,4.0,95.0,1.0,20.0,7.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Grande Nonfat Milk,200.0,0.3,140.0,0.0,35.0,12.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,2% Milk,250.0,6.0,150.0,0.0,35.0,12.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Soymilk,210.0,5.0,120.0,1.0,26.0,9.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Venti Nonfat Milk,250.0,0.3,180.0,0.0,45.0,15.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,2% Milk,320.0,9.0,200.0,0.0,44.0,15.0
+Vanilla Latte (Or Other Flavoured Latte),Starbucks,Classic Espresso Drinks,Soymilk,270.0,7.0,160.0,2.0,33.0,12.0
+Caffè Americano,Starbucks,Classic Espresso Drinks,Short,5.0,0.0,5.0,0.0,0.0,0.4
+Caffè Americano,Starbucks,Classic Espresso Drinks,Tall,10.0,0.0,10.0,0.0,0.0,1.0
+Caffè Americano,Starbucks,Classic Espresso Drinks,Grande,15.0,0.0,15.0,0.0,0.0,1.0
+Caffè Americano,Starbucks,Classic Espresso Drinks,Venti,25.0,0.0,15.0,0.0,0.0,1.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Short Nonfat Milk,50.0,0.1,60.0,0.0,7.0,5.0
+Cappuccino,Starbucks,Classic Espresso Drinks,2% Milk,80.0,3.0,70.0,0.0,7.0,5.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Soymilk,50.0,1.5,40.0,0.0,3.0,3.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Tall Nonfat Milk,60.0,0.1,70.0,0.0,8.0,6.0
+Cappuccino,Starbucks,Classic Espresso Drinks,2% Milk,90.0,3.5,80.0,0.0,8.0,6.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Soymilk,70.0,3.0,65.0,1.0,4.0,5.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Grande Nonfat Milk,80.0,0.2,90.0,0.0,10.0,8.0
+Cappuccino,Starbucks,Classic Espresso Drinks,2% Milk,120.0,4.0,100.0,0.0,10.0,8.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Soymilk,100.0,3.5,80.0,1.0,5.0,7.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Venti Nonfat Milk,110.0,0.2,120.0,0.0,14.0,10.0
+Cappuccino,Starbucks,Classic Espresso Drinks,2% Milk,150.0,6.0,135.0,0.0,14.0,10.0
+Cappuccino,Starbucks,Classic Espresso Drinks,Soymilk,120.0,4.5,110.0,1.0,7.0,9.0
+Espresso,Starbucks,Classic Espresso Drinks,Solo,5.0,0.0,0.0,0.0,0.0,0.4
+Espresso,Starbucks,Classic Espresso Drinks,Doppio,10.0,0.0,1.0,0.0,0.0,1.0
+Skinny Latte (Any Flavour),Starbucks,Classic Espresso Drinks,Short Nonfat Milk,60.0,0.1,80.0,0.0,8.0,6.0
+Skinny Latte (Any Flavour),Starbucks,Classic Espresso Drinks,Tall Nonfat Milk,100.0,0.2,125.0,0.0,13.0,9.0
+Skinny Latte (Any Flavour),Starbucks,Classic Espresso Drinks,Grande Nonfat Milk,120.0,0.3,160.0,0.0,16.0,12.0
+Skinny Latte (Any Flavour),Starbucks,Classic Espresso Drinks,Venti Nonfat Milk,160.0,0.3,200.0,0.0,21.0,15.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Short Nonfat Milk,100.0,1.0,70.0,0.0,15.0,6.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,2% Milk,120.0,4.0,80.0,0.0,15.0,5.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Soymilk,100.0,3.0,60.0,1.0,11.0,4.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Tall Nonfat Milk,140.0,1.0,105.0,0.0,24.0,8.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,2% Milk,180.0,5.0,115.0,0.0,23.0,8.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Soymilk,150.0,4.5,90.0,1.0,17.0,7.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Grande Nonfat Milk,190.0,1.0,130.0,0.0,32.0,11.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,2% Milk,240.0,7.0,150.0,0.0,32.0,10.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Soymilk,200.0,5.0,115.0,1.0,24.0,9.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Venti Nonfat Milk,240.0,1.0,170.0,0.0,41.0,13.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,2% Milk,300.0,8.0,180.0,0.0,40.0,13.0
+Caramel Macchiato,Starbucks,Signature Espresso Drinks,Soymilk,250.0,7.0,140.0,1.0,31.0,11.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Short Nonfat Milk,180.0,3.0,120.0,0.0,29.0,7.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,200.0,6.0,125.0,0.0,29.0,7.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,180.0,5.0,110.0,1.0,25.0,6.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Tall Nonfat Milk,270.0,4.5,190.0,0.0,45.0,12.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,310.0,9.0,200.0,0.0,44.0,11.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,280.0,8.0,170.0,1.0,39.0,10.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Grande Nonfat Milk,350.0,6.0,240.0,0.0,58.0,15.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,400.0,11.0,250.0,0.0,58.0,15.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,370.0,10.0,220.0,1.0,51.0,13.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Venti Nonfat Milk,450.0,7.0,310.0,0.0,74.0,19.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,510.0,15.0,330.0,0.0,74.0,19.0
+White Chocolate Mocha (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,460.0,13.0,290.0,1.0,64.0,16.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Short Nonfat Milk,130.0,1.5,70.0,1.0,23.0,7.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,150.0,4.5,80.0,1.0,22.0,7.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,130.0,3.5,60.0,2.0,18.0,6.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Tall Nonfat Milk,190.0,2.0,110.0,1.0,32.0,11.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,230.0,7.0,120.0,1.0,32.0,10.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,200.0,6.0,95.0,2.0,25.0,9.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Grande Nonfat Milk,240.0,2.5,140.0,2.0,41.0,14.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,290.0,9.0,160.0,2.0,41.0,14.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,250.0,7.0,125.0,3.0,32.0,12.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Venti Nonfat Milk,320.0,3.0,180.0,2.0,55.0,18.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,2% Milk,380.0,11.0,200.0,2.0,54.0,17.0
+Hot Chocolate (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Soymilk,330.0,9.0,160.0,4.0,44.0,15.0
+Caramel Apple Spice (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Short,140.0,0.0,10.0,0.0,33.0,0.0
+Caramel Apple Spice (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Tall,210.0,0.0,15.0,0.0,49.0,0.0
+Caramel Apple Spice (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Grande,280.0,0.0,20.0,0.0,65.0,0.0
+Caramel Apple Spice (Without Whipped Cream),Starbucks,Signature Espresso Drinks,Venti,360.0,0.0,25.0,0.0,83.0,0.0
+Tazo® Tea,Starbucks,Tazo® Tea Drinks,Short,0.0,0.0,0.0,0.0,0.0,0.0
+Tazo® Tea,Starbucks,Tazo® Tea Drinks,Tall,0.0,0.0,0.0,0.0,0.0,0.0
+Tazo® Tea,Starbucks,Tazo® Tea Drinks,Grande,0.0,0.0,0.0,0.0,0.0,0.0
+Tazo® Tea,Starbucks,Tazo® Tea Drinks,Venti,0.0,0.0,0.0,0.0,0.0,0.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Short Nonfat Milk,100.0,0.1,50.0,0.0,21.0,4.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,120.0,2.0,55.0,0.0,21.0,4.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,110.0,1.5,45.0,0.0,18.0,3.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Tall Nonfat Milk,160.0,0.2,80.0,0.0,32.0,6.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,190.0,3.5,90.0,0.0,32.0,6.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,160.0,2.5,70.0,1.0,28.0,5.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Grande Nonfat Milk,210.0,0.2,105.0,0.0,43.0,8.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,240.0,4.5,115.0,0.0,42.0,8.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,220.0,3.5,90.0,1.0,37.0,6.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Venti Nonfat Milk,260.0,0.3,135.0,0.0,54.0,10.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,310.0,6.0,150.0,0.0,53.0,10.0
+Tazo® Chai Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,280.0,4.5,115.0,1.0,46.0,8.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Short Nonfat Milk,130.0,0.2,85.0,0.0,25.0,7.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,170.0,4.0,95.0,0.0,25.0,7.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,140.0,3.0,70.0,1.0,20.0,6.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Tall Nonfat Milk,210.0,0.4,125.0,1.0,41.0,11.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,260.0,6.0,140.0,1.0,40.0,10.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,230.0,4.5,110.0,2.0,33.0,9.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Grande Nonfat Milk,290.0,0.5,160.0,1.0,56.0,14.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,350.0,8.0,180.0,1.0,55.0,14.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,310.0,6.0,140.0,3.0,46.0,11.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Venti Nonfat Milk,370.0,0.5,200.0,2.0,71.0,18.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,450.0,10.0,230.0,2.0,71.0,17.0
+Tazo® Green Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,390.0,8.0,180.0,4.0,58.0,14.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Short Nonfat Milk,80.0,0.1,45.0,0.0,16.0,4.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,90.0,2.0,50.0,0.0,15.0,3.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,80.0,1.5,40.0,0.0,13.0,3.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Tall Nonfat Milk,120.0,0.1,65.0,0.0,23.0,5.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,140.0,3.0,75.0,0.0,23.0,5.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,130.0,2.5,60.0,1.0,19.0,4.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Grande Nonfat Milk,150.0,0.2,85.0,0.0,31.0,7.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,190.0,4.0,95.0,0.0,30.0,7.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,170.0,3.5,80.0,1.0,25.0,6.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Venti Nonfat Milk,190.0,0.2,110.0,0.0,39.0,9.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,2% Milk,230.0,5.0,125.0,0.0,38.0,9.0
+Tazo® Full-Leaf Tea Latte,Starbucks,Tazo® Tea Drinks,Soymilk,210.0,4.0,100.0,1.0,32.0,7.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Short Nonfat Milk,80.0,0.1,45.0,0.0,16.0,4.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,2% Milk,90.0,2.0,50.0,0.0,15.0,3.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Soymilk,80.0,1.5,40.0,0.0,13.0,3.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Tall Nonfat Milk,120.0,0.1,65.0,0.0,23.0,5.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,2% Milk,140.0,3.0,75.0,0.0,23.0,5.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Soymilk,130.0,2.5,60.0,1.0,19.0,4.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Grande Nonfat Milk,150.0,0.2,85.0,0.0,31.0,7.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,2% Milk,190.0,4.0,95.0,0.0,30.0,7.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Soymilk,170.0,3.5,80.0,1.0,25.0,6.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Venti Nonfat Milk,190.0,0.2,110.0,0.0,39.0,9.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,2% Milk,230.0,5.0,125.0,0.0,38.0,9.0
+Tazo® Full-Leaf Red Tea Latte (Vanilla Rooibos),Starbucks,Tazo® Tea Drinks,Soymilk,210.0,4.0,100.0,1.0,32.0,7.0
+Iced Brewed Coffee (With Classic Syrup),Starbucks,Shaken Iced Beverages,Tall,60.0,0.0,4.0,0.0,15.0,0.2
+Iced Brewed Coffee (With Classic Syrup),Starbucks,Shaken Iced Beverages,Grande,90.0,0.1,5.0,0.0,21.0,0.3
+Iced Brewed Coffee (With Classic Syrup),Starbucks,Shaken Iced Beverages,Venti,130.0,0.1,5.0,0.0,31.0,0.4
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Tall Nonfat Milk,80.0,0.1,25.0,0.0,18.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,2% Milk,90.0,1.0,25.0,0.0,18.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Soymilk,80.0,1.0,20.0,0.0,17.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Grande Nonfat Milk,110.0,0.1,30.0,0.0,24.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,2% Milk,120.0,1.5,35.0,0.0,24.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Soymilk,110.0,1.0,30.0,0.0,22.0,2.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Venti Nonfat Milk,160.0,0.1,50.0,0.0,36.0,4.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,2% Milk,180.0,2.0,55.0,0.0,36.0,4.0
+Iced Brewed Coffee (With Milk & Classic Syrup),Starbucks,Shaken Iced Beverages,Soymilk,170.0,1.5,45.0,0.0,33.0,3.0
+Shaken Iced Tazo® Tea (With Classic Syrup),Starbucks,Shaken Iced Beverages,Tall,60.0,0.0,0.0,0.0,15.0,0.0
+Shaken Iced Tazo® Tea (With Classic Syrup),Starbucks,Shaken Iced Beverages,Grande,80.0,0.0,0.0,0.0,21.0,0.0
+Shaken Iced Tazo® Tea (With Classic Syrup),Starbucks,Shaken Iced Beverages,Venti,120.0,0.0,0.0,0.0,31.0,0.0
+Shaken Iced Tazo® Tea Lemonade (With Classic Syrup),Starbucks,Shaken Iced Beverages,Tall,100.0,0.0,0.0,0.0,24.0,0.1
+Shaken Iced Tazo® Tea Lemonade (With Classic Syrup),Starbucks,Shaken Iced Beverages,Grande,130.0,0.0,0.0,0.0,33.0,0.1
+Shaken Iced Tazo® Tea Lemonade (With Classic Syrup),Starbucks,Shaken Iced Beverages,Venti,190.0,0.0,0.0,0.0,49.0,0.1
+Banana Chocolate Smoothie,Starbucks,Smoothies,Grande Nonfat Milk,280.0,2.5,150.0,7.0,34.0,20.0
+Banana Chocolate Smoothie,Starbucks,Smoothies,2% Milk,300.0,5.0,160.0,7.0,34.0,20.0
+Banana Chocolate Smoothie,Starbucks,Smoothies,Soymilk,290.0,4.5,150.0,7.0,31.0,19.0
+Orange Mango Banana Smoothie,Starbucks,Smoothies,Grande Nonfat Milk,260.0,1.0,120.0,6.0,37.0,16.0
+Orange Mango Banana Smoothie,Starbucks,Smoothies,2% Milk,270.0,1.5,125.0,6.0,37.0,16.0
+Orange Mango Banana Smoothie,Starbucks,Smoothies,Soymilk,270.0,1.5,120.0,6.0,36.0,15.0
+Strawberry Banana Smoothie,Starbucks,Smoothies,Grande Nonfat Milk,290.0,1.0,125.0,7.0,41.0,16.0
+Strawberry Banana Smoothie,Starbucks,Smoothies,2% Milk,290.0,2.0,125.0,7.0,41.0,16.0
+Strawberry Banana Smoothie,Starbucks,Smoothies,Soymilk,290.0,2.0,120.0,8.0,40.0,16.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Tall Nonfat Milk,160.0,0.1,160.0,0.0,36.0,3.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Whole Milk,180.0,2.5,160.0,0.0,36.0,3.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Soymilk,160.0,1.5,150.0,0.0,34.0,2.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Grande Nonfat Milk,220.0,0.1,210.0,0.0,50.0,4.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Whole Milk,240.0,3.0,220.0,0.0,50.0,3.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Soymilk,220.0,1.5,210.0,0.0,47.0,3.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Venti Nonfat Milk,310.0,0.1,300.0,0.0,69.0,6.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Whole Milk,350.0,5.0,300.0,0.0,69.0,5.0
+Coffee,Starbucks,Frappuccino® Blended Coffee,Soymilk,310.0,2.5,300.0,1.0,66.0,5.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Tall Nonfat Milk,180.0,0.5,150.0,1.0,40.0,3.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,200.0,3.0,160.0,1.0,40.0,3.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,180.0,2.0,150.0,1.0,38.0,3.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Grande Nonfat Milk,260.0,1.0,220.0,1.0,58.0,4.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,290.0,4.0,220.0,1.0,58.0,4.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,260.0,2.5,220.0,1.0,55.0,4.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Venti Nonfat Milk,340.0,1.0,300.0,1.0,76.0,7.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,390.0,6.0,300.0,1.0,76.0,6.0
+Mocha (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,350.0,3.0,290.0,2.0,73.0,6.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Tall Nonfat Milk,180.0,0.1,160.0,0.0,41.0,3.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,200.0,2.5,160.0,0.0,41.0,3.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,180.0,1.5,150.0,0.0,39.0,2.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Grande Nonfat Milk,280.0,0.1,220.0,0.0,59.0,4.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,280.0,3.5,220.0,0.0,59.0,3.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,260.0,1.5,220.0,0.0,56.0,3.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Venti Nonfat Milk,330.0,0.1,290.0,0.0,77.0,5.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,370.0,5.0,300.0,0.0,77.0,5.0
+Caramel (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,340.0,2.5,290.0,1.0,73.0,5.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Tall Nonfat Milk,220.0,3.0,170.0,1.0,44.0,4.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,240.0,5.0,170.0,1.0,44.0,4.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,220.0,4.0,170.0,1.0,42.0,3.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Grande Nonfat Milk,310.0,4.0,250.0,2.0,62.0,5.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,340.0,7.0,250.0,2.0,62.0,5.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,310.0,6.0,240.0,2.0,60.0,4.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Venti Nonfat Milk,420.0,5.0,340.0,2.0,84.0,7.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Whole Milk,460.0,10.0,340.0,2.0,84.0,7.0
+Java Chip (Without Whipped Cream),Starbucks,Frappuccino® Blended Coffee,Soymilk,430.0,8.0,330.0,3.0,80.0,6.0
+Coffee,Starbucks,Frappuccino® Light Blended Coffee,Tall Nonfat Milk,90.0,0.1,160.0,0.0,19.0,3.0
+Coffee,Starbucks,Frappuccino® Light Blended Coffee,Grande Nonfat Milk,120.0,0.1,210.0,0.0,26.0,3.0
+Coffee,Starbucks,Frappuccino® Light Blended Coffee,Venti Nonfat Milk,160.0,0.1,270.0,0.0,33.0,5.0
+Mocha,Starbucks,Frappuccino® Light Blended Coffee,Tall Nonfat Milk,110.0,0.5,150.0,1.0,23.0,3.0
+Mocha,Starbucks,Frappuccino® Light Blended Coffee,Grande Nonfat Milk,150.0,1.0,200.0,1.0,30.0,4.0
+Mocha,Starbucks,Frappuccino® Light Blended Coffee,Venti Nonfat Milk,210.0,1.0,280.0,1.0,42.0,6.0
+Caramel,Starbucks,Frappuccino® Light Blended Coffee,Tall Nonfat Milk,100.0,0.1,140.0,0.0,23.0,3.0
+Caramel,Starbucks,Frappuccino® Light Blended Coffee,Grande Nonfat Milk,150.0,0.1,200.0,0.0,32.0,3.0
+Caramel,Starbucks,Frappuccino® Light Blended Coffee,Venti Nonfat Milk,200.0,0.1,270.0,0.0,43.0,5.0
+Java Chip,Starbucks,Frappuccino® Light Blended Coffee,Tall Nonfat Milk,150.0,3.0,170.0,1.0,27.0,4.0
+Java Chip,Starbucks,Frappuccino® Light Blended Coffee,Grande Nonfat Milk,220.0,4.0,240.0,2.0,39.0,5.0
+Java Chip,Starbucks,Frappuccino® Light Blended Coffee,Venti Nonfat Milk,290.0,5.0,320.0,2.0,52.0,7.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Tall Nonfat Milk,170.0,0.1,140.0,0.0,38.0,3.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Whole Milk,190.0,3.0,140.0,0.0,37.0,3.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Soymilk,170.0,1.5,135.0,1.0,35.0,3.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Grande Nonfat Milk,230.0,0.2,190.0,0.0,52.0,4.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Whole Milk,260.0,4.0,190.0,0.0,52.0,4.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Soymilk,240.0,2.0,180.0,1.0,49.0,3.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Venti Nonfat Milk,310.0,0.2,260.0,0.0,69.0,6.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Whole Milk,350.0,6.0,260.0,0.0,68.0,6.0
+Strawberries & Crème (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Soymilk,320.0,,250.0,1.0,64.0,5.0
+Vanilla Bean (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Tall Nonfat Milk,170.0,0.1,160.0,0.0,38.0,4.0
+Vanilla Bean (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Whole Milk,200.0,3.5,160.0,0.0,38.0,3.0
+Vanilla Bean (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Soymilk,180.0,1.5,160.0,1.0,35.0,3.0
+Vanilla Bean (Without Whipped Cream),Starbucks,Frappuccino® Blended Crème,Grande Nonfat Milk,240.0,0.1,230.0,0.0,55.0,5.0

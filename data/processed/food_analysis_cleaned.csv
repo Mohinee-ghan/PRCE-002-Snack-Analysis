@@ -1,0 +1,224 @@
+item_name,brand,category,calories,fat_g,carbs_g,fiber_g,protein_g
+Egg McMuffin,McDonald's,Breakfast,300.0,13.0,31.0,4.0,17.0
+Egg White Delight,McDonald's,Breakfast,250.0,8.0,30.0,4.0,18.0
+Sausage McMuffin,McDonald's,Breakfast,370.0,23.0,29.0,4.0,14.0
+Sausage McMuffin with Egg,McDonald's,Breakfast,450.0,28.0,30.0,4.0,21.0
+Sausage McMuffin with Egg Whites,McDonald's,Breakfast,400.0,23.0,30.0,4.0,21.0
+Steak & Egg McMuffin,McDonald's,Breakfast,430.0,23.0,31.0,4.0,26.0
+"Bacon, Egg & Cheese Biscuit (Regular Biscuit)",McDonald's,Breakfast,460.0,26.0,38.0,2.0,19.0
+"Bacon, Egg & Cheese Biscuit (Large Biscuit)",McDonald's,Breakfast,520.0,30.0,43.0,3.0,19.0
+"Bacon, Egg & Cheese Biscuit with Egg Whites (Regular Biscuit)",McDonald's,Breakfast,410.0,20.0,36.0,2.0,20.0
+"Bacon, Egg & Cheese Biscuit with Egg Whites (Large Biscuit)",McDonald's,Breakfast,470.0,25.0,42.0,3.0,20.0
+Sausage Biscuit (Regular Biscuit),McDonald's,Breakfast,430.0,27.0,34.0,2.0,11.0
+Sausage Biscuit (Large Biscuit),McDonald's,Breakfast,480.0,31.0,39.0,3.0,11.0
+Sausage Biscuit with Egg (Regular Biscuit),McDonald's,Breakfast,510.0,33.0,36.0,2.0,18.0
+Sausage Biscuit with Egg (Large Biscuit),McDonald's,Breakfast,570.0,37.0,42.0,3.0,18.0
+Sausage Biscuit with Egg Whites (Regular Biscuit),McDonald's,Breakfast,460.0,27.0,34.0,2.0,18.0
+Sausage Biscuit with Egg Whites (Large Biscuit),McDonald's,Breakfast,520.0,32.0,40.0,3.0,18.0
+Southern Style Chicken Biscuit (Regular Biscuit),McDonald's,Breakfast,410.0,20.0,41.0,2.0,17.0
+Southern Style Chicken Biscuit (Large Biscuit),McDonald's,Breakfast,470.0,24.0,46.0,3.0,17.0
+Steak & Egg Biscuit (Regular Biscuit),McDonald's,Breakfast,540.0,32.0,38.0,2.0,25.0
+"Bacon, Egg & Cheese McGriddles",McDonald's,Breakfast,460.0,21.0,48.0,2.0,19.0
+"Bacon, Egg & Cheese McGriddles with Egg Whites",McDonald's,Breakfast,400.0,15.0,47.0,2.0,20.0
+Sausage McGriddles,McDonald's,Breakfast,420.0,22.0,44.0,2.0,11.0
+"Sausage, Egg & Cheese McGriddles",McDonald's,Breakfast,550.0,31.0,48.0,2.0,20.0
+"Sausage, Egg & Cheese McGriddles with Egg Whites",McDonald's,Breakfast,500.0,26.0,46.0,2.0,21.0
+"Bacon, Egg & Cheese Bagel",McDonald's,Breakfast,620.0,31.0,57.0,3.0,30.0
+"Bacon, Egg & Cheese Bagel with Egg Whites",McDonald's,Breakfast,570.0,25.0,55.0,3.0,30.0
+"Steak, Egg & Cheese Bagel",McDonald's,Breakfast,670.0,35.0,56.0,3.0,33.0
+Big Breakfast (Regular Biscuit),McDonald's,Breakfast,740.0,48.0,51.0,3.0,28.0
+Big Breakfast (Large Biscuit),McDonald's,Breakfast,800.0,52.0,56.0,4.0,28.0
+Big Breakfast with Egg Whites (Regular Biscuit),McDonald's,Breakfast,640.0,37.0,50.0,3.0,26.0
+Big Breakfast with Egg Whites (Large Biscuit),McDonald's,Breakfast,690.0,41.0,55.0,4.0,26.0
+Big Breakfast with Hotcakes (Regular Biscuit),McDonald's,Breakfast,1090.0,56.0,111.0,6.0,36.0
+Big Breakfast with Hotcakes (Large Biscuit),McDonald's,Breakfast,1150.0,60.0,116.0,7.0,36.0
+Big Breakfast with Hotcakes and Egg Whites (Regular Biscuit),McDonald's,Breakfast,990.0,46.0,110.0,6.0,35.0
+Big Breakfast with Hotcakes and Egg Whites (Large Biscuit),McDonald's,Breakfast,1050.0,50.0,115.0,7.0,35.0
+Hotcakes,McDonald's,Breakfast,350.0,9.0,60.0,3.0,8.0
+Hotcakes and Sausage,McDonald's,Breakfast,520.0,24.0,61.0,3.0,15.0
+Sausage Burrito,McDonald's,Breakfast,300.0,16.0,26.0,1.0,12.0
+Hash Brown,McDonald's,Breakfast,150.0,9.0,15.0,2.0,1.0
+Cinnamon Melts,McDonald's,Breakfast,460.0,19.0,66.0,3.0,6.0
+Fruit & Maple Oatmeal,McDonald's,Breakfast,290.0,4.0,58.0,5.0,5.0
+Fruit & Maple Oatmeal without Brown Sugar,McDonald's,Breakfast,260.0,4.0,49.0,5.0,5.0
+Big Mac,McDonald's,Beef & Pork,530.0,27.0,47.0,3.0,24.0
+Quarter Pounder with Cheese,McDonald's,Beef & Pork,520.0,26.0,41.0,3.0,30.0
+Quarter Pounder with Bacon & Cheese,McDonald's,Beef & Pork,600.0,29.0,48.0,3.0,37.0
+Quarter Pounder with Bacon Habanero Ranch,McDonald's,Beef & Pork,610.0,31.0,46.0,3.0,37.0
+Quarter Pounder Deluxe,McDonald's,Beef & Pork,540.0,27.0,45.0,3.0,29.0
+Double Quarter Pounder with Cheese,McDonald's,Beef & Pork,750.0,43.0,42.0,3.0,48.0
+Hamburger,McDonald's,Beef & Pork,240.0,8.0,32.0,1.0,12.0
+Cheeseburger,McDonald's,Beef & Pork,290.0,11.0,33.0,2.0,15.0
+Double Cheeseburger,McDonald's,Beef & Pork,430.0,21.0,35.0,2.0,24.0
+Bacon Clubhouse Burger,McDonald's,Beef & Pork,720.0,40.0,51.0,4.0,39.0
+McDouble,McDonald's,Beef & Pork,380.0,17.0,34.0,2.0,22.0
+Bacon McDouble,McDonald's,Beef & Pork,440.0,22.0,35.0,2.0,27.0
+Daily Double,McDonald's,Beef & Pork,430.0,22.0,34.0,2.0,22.0
+Jalapeño Double,McDonald's,Beef & Pork,430.0,23.0,35.0,2.0,22.0
+McRib,McDonald's,Beef & Pork,500.0,26.0,44.0,3.0,22.0
+Premium Crispy Chicken Classic Sandwich,McDonald's,Chicken & Fish,510.0,22.0,55.0,3.0,24.0
+Premium Grilled Chicken Classic Sandwich,McDonald's,Chicken & Fish,350.0,9.0,42.0,3.0,28.0
+Premium Crispy Chicken Club Sandwich,McDonald's,Chicken & Fish,670.0,33.0,58.0,3.0,36.0
+Premium Grilled Chicken Club Sandwich,McDonald's,Chicken & Fish,510.0,20.0,44.0,3.0,40.0
+Premium Crispy Chicken Ranch BLT Sandwich,McDonald's,Chicken & Fish,610.0,28.0,57.0,3.0,32.0
+Premium Grilled Chicken Ranch BLT Sandwich,McDonald's,Chicken & Fish,450.0,15.0,43.0,3.0,36.0
+Bacon Clubhouse Crispy Chicken Sandwich,McDonald's,Chicken & Fish,750.0,38.0,65.0,4.0,36.0
+Bacon Clubhouse Grilled Chicken Sandwich,McDonald's,Chicken & Fish,590.0,25.0,51.0,4.0,40.0
+Southern Style Crispy Chicken Sandwich,McDonald's,Chicken & Fish,430.0,19.0,43.0,2.0,21.0
+McChicken,McDonald's,Chicken & Fish,360.0,16.0,40.0,2.0,14.0
+Bacon Cheddar McChicken,McDonald's,Chicken & Fish,480.0,24.0,43.0,2.0,22.0
+Bacon Buffalo Ranch McChicken,McDonald's,Chicken & Fish,430.0,21.0,41.0,2.0,20.0
+Buffalo Ranch McChicken,McDonald's,Chicken & Fish,360.0,16.0,40.0,2.0,14.0
+Premium McWrap Chicken & Bacon (Crispy Chicken),McDonald's,Chicken & Fish,630.0,32.0,56.0,3.0,32.0
+Premium McWrap Chicken & Bacon (Grilled Chicken),McDonald's,Chicken & Fish,480.0,19.0,42.0,3.0,36.0
+Premium McWrap Chicken & Ranch (Crispy Chicken),McDonald's,Chicken & Fish,610.0,31.0,56.0,3.0,27.0
+Premium McWrap Chicken & Ranch (Grilled Chicken),McDonald's,Chicken & Fish,450.0,18.0,42.0,3.0,30.0
+Premium McWrap Southwest Chicken (Crispy Chicken),McDonald's,Chicken & Fish,670.0,33.0,68.0,5.0,27.0
+Premium McWrap Southwest Chicken (Grilled Chicken),McDonald's,Chicken & Fish,520.0,20.0,55.0,5.0,31.0
+Premium McWrap Chicken Sweet Chili (Crispy Chicken),McDonald's,Chicken & Fish,540.0,23.0,61.0,3.0,23.0
+Premium McWrap Chicken Sweet Chili (Grilled Chicken),McDonald's,Chicken & Fish,380.0,10.0,47.0,3.0,27.0
+Chicken McNuggets (4 piece),McDonald's,Chicken & Fish,190.0,12.0,12.0,1.0,9.0
+Chicken McNuggets (6 piece),McDonald's,Chicken & Fish,280.0,18.0,18.0,1.0,13.0
+Chicken McNuggets (10 piece),McDonald's,Chicken & Fish,470.0,30.0,30.0,2.0,22.0
+Chicken McNuggets (20 piece),McDonald's,Chicken & Fish,940.0,59.0,59.0,3.0,44.0
+Chicken McNuggets (40 piece),McDonald's,Chicken & Fish,1880.0,118.0,118.0,6.0,87.0
+Filet-O-Fish,McDonald's,Chicken & Fish,390.0,19.0,39.0,2.0,15.0
+Premium Bacon Ranch Salad (without Chicken),McDonald's,Salads,140.0,7.0,10.0,3.0,9.0
+Premium Bacon Ranch Salad with Crispy Chicken,McDonald's,Salads,380.0,21.0,22.0,2.0,25.0
+Premium Bacon Ranch Salad with Grilled Chicken,McDonald's,Salads,220.0,8.0,8.0,2.0,29.0
+Premium Southwest Salad (without Chicken),McDonald's,Salads,140.0,4.5,20.0,6.0,6.0
+Premium Southwest Salad with Crispy Chicken,McDonald's,Salads,450.0,22.0,42.0,7.0,23.0
+Premium Southwest Salad with Grilled Chicken,McDonald's,Salads,290.0,8.0,28.0,7.0,27.0
+Chipotle BBQ Snack Wrap (Crispy Chicken),McDonald's,Snacks & Sides,340.0,15.0,37.0,1.0,14.0
+Chipotle BBQ Snack Wrap (Grilled Chicken),McDonald's,Snacks & Sides,260.0,8.0,30.0,1.0,16.0
+Honey Mustard Snack Wrap (Crispy Chicken),McDonald's,Snacks & Sides,330.0,15.0,34.0,1.0,14.0
+Honey Mustard Snack Wrap (Grilled Chicken),McDonald's,Snacks & Sides,250.0,8.0,27.0,1.0,16.0
+Ranch Snack Wrap (Crispy Chicken),McDonald's,Snacks & Sides,360.0,20.0,32.0,1.0,15.0
+Ranch Snack Wrap (Grilled Chicken),McDonald's,Snacks & Sides,280.0,13.0,25.0,1.0,16.0
+Small French Fries,McDonald's,Snacks & Sides,230.0,11.0,30.0,2.0,2.0
+Medium French Fries,McDonald's,Snacks & Sides,340.0,16.0,44.0,4.0,4.0
+Large French Fries,McDonald's,Snacks & Sides,510.0,24.0,67.0,5.0,6.0
+Kids French Fries,McDonald's,Snacks & Sides,110.0,5.0,15.0,1.0,1.0
+Side Salad,McDonald's,Snacks & Sides,20.0,0.0,4.0,1.0,1.0
+Apple Slices,McDonald's,Snacks & Sides,15.0,0.0,4.0,0.0,0.0
+Fruit 'n Yogurt Parfait,McDonald's,Snacks & Sides,150.0,2.0,30.0,1.0,4.0
+Baked Apple Pie,McDonald's,Desserts,250.0,13.0,32.0,4.0,2.0
+Chocolate Chip Cookie,McDonald's,Desserts,160.0,8.0,21.0,1.0,2.0
+Oatmeal Raisin Cookie,McDonald's,Desserts,150.0,6.0,22.0,1.0,2.0
+Kids Ice Cream Cone,McDonald's,Desserts,45.0,1.5,7.0,0.0,1.0
+Hot Fudge Sundae,McDonald's,Desserts,330.0,9.0,53.0,1.0,8.0
+Hot Caramel Sundae,McDonald's,Desserts,340.0,8.0,60.0,0.0,7.0
+Strawberry Sundae,McDonald's,Desserts,280.0,6.0,49.0,0.0,6.0
+Chonga Bagel,Starbucks,Food,300.0,5.0,50.0,3.0,12.0
+8-Grain Roll,Starbucks,Food,380.0,6.0,70.0,7.0,10.0
+Almond Croissant,Starbucks,Food,410.0,22.0,45.0,3.0,10.0
+Apple Fritter,Starbucks,Food,460.0,23.0,56.0,2.0,7.0
+Banana Nut Bread,Starbucks,Food,420.0,22.0,52.0,2.0,6.0
+Blueberry Muffin with Yogurt and Honey,Starbucks,Food,380.0,16.0,53.0,1.0,6.0
+Blueberry Scone,Starbucks,Food,420.0,17.0,61.0,2.0,5.0
+Butter Croissant,Starbucks,Food,240.0,12.0,28.0,1.0,5.0
+Butterfly Cookie,Starbucks,Food,350.0,22.0,38.0,0.0,2.0
+Cheese Danish,Starbucks,Food,320.0,16.0,36.0,1.0,8.0
+Chewy Chocolate Cookie,Starbucks,Food,170.0,5.0,30.0,2.0,2.0
+Chocolate Chip Cookie,Starbucks,Food,310.0,15.0,42.0,2.0,4.0
+Chocolate Chunk Muffin,Starbucks,Food,440.0,21.0,60.0,2.0,7.0
+Chocolate Croissant,Starbucks,Food,330.0,18.0,38.0,1.0,6.0
+Chocolate Hazelnut Croissant,Starbucks,Food,390.0,22.0,43.0,2.0,7.0
+Chocolate Marble Loaf Cake,Starbucks,Food,490.0,24.0,64.0,2.0,6.0
+Cinnamon Morning Bun,Starbucks,Food,390.0,15.0,56.0,2.0,8.0
+Cinnamon Raisin Bagel,Starbucks,Food,270.0,1.0,58.0,3.0,9.0
+Classic Coffee Cake,Starbucks,Food,390.0,16.0,57.0,1.0,5.0
+Cookie Butter Bar,Starbucks,Food,360.0,23.0,36.0,0.0,2.0
+Cranberry Orange Scone,Starbucks,Food,420.0,15.0,64.0,1.0,6.0
+Devil's Food Doughnut,Starbucks,Food,430.0,23.0,53.0,2.0,5.0
+Double Chocolate Brownie,Starbucks,Food,410.0,24.0,46.0,3.0,6.0
+Double Chocolate Chunk Brownie,Starbucks,Food,490.0,28.0,55.0,3.0,7.0
+Double Chocolate Loaf Cake,Starbucks,Food,440.0,23.0,54.0,3.0,5.0
+Everybody's Favorite - Bantam Bagel (2 Pack),Starbucks,Food,100.0,3.5,14.0,0.0,3.0
+Everything Bagel with Cheese,Starbucks,Food,290.0,3.5,53.0,2.0,11.0
+Frappuccino® Cookie Straw,Starbucks,Food,90.0,3.0,14.0,0.0,1.0
+French Toast - Bantam Bagels (2 Pack),Starbucks,Food,200.0,8.0,30.0,0.0,6.0
+Gluten-Free Marshmallow Dream Bar,Starbucks,Food,240.0,5.0,45.0,0.0,2.0
+Ice Cream Cone Sugar Cookie,Starbucks,Food,250.0,14.0,29.0,1.0,3.0
+Iced Lemon Pound Cake,Starbucks,Food,470.0,20.0,68.0,1.0,6.0
+Michigan Cherry Oat Bar,Starbucks,Food,310.0,10.0,47.0,2.0,3.0
+Multigrain Bagel,Starbucks,Food,350.0,4.0,64.0,8.0,17.0
+Oatmeal Cookie,Starbucks,Food,290.0,12.0,40.0,3.0,5.0
+Octopus Cookie,Starbucks,Food,330.0,18.0,39.0,1.0,3.0
+Old-Fashioned Glazed Doughnut,Starbucks,Food,480.0,27.0,56.0,1.0,5.0
+Peanut butter cup cookie,Starbucks,Food,360.0,21.0,36.0,3.0,8.0
+Pecan Tart,Starbucks,Food,330.0,18.0,39.0,1.0,4.0
+Petite Vanilla Bean Scone,Starbucks,Food,120.0,4.5,18.0,0.0,2.0
+Plain Bagel,Starbucks,Food,280.0,1.5,56.0,2.0,9.0
+Pumpkin Bread,Starbucks,Food,410.0,15.0,63.0,2.0,6.0
+Raspberry Swirl Loaf Cake,Starbucks,Food,420.0,17.0,61.0,1.0,6.0
+Raspberry Whoopie Pie,Starbucks,Food,360.0,18.0,45.0,1.0,3.0
+Reduced-Fat Cinnamon Swirl Coffee Cake,Starbucks,Food,370.0,9.0,67.0,2.0,5.0
+S'mores Bar,Starbucks,Food,330.0,17.0,44.0,1.0,2.0
+S'mores Bar Multipack,Starbucks,Food,330.0,17.0,44.0,1.0,2.0
+Sprouted Grain Vegan Bagel,Starbucks,Food,330.0,6.0,57.0,7.0,12.0
+Strawberry Cake Pop,Starbucks,Food,180.0,9.0,23.0,0.0,2.0
+The Classic - Bantam Bagels (2 Pack),Starbucks,Food,200.0,8.0,28.0,0.0,6.0
+Toffeedoodle,Starbucks,Food,300.0,13.0,44.0,1.0,3.0
+Vanilla Bean Whoopie Pie,Starbucks,Food,360.0,18.0,45.0,1.0,3.0
+Vermont Maple Walnut Muffin,Starbucks,Food,390.0,21.0,45.0,2.0,6.0
+Volpi™ Pepperoni & Tomato Savory Foldover,Starbucks,Food,270.0,14.0,27.0,2.0,10.0
+Strawberries & Jam Sandwich,Starbucks,Food,600.0,25.0,80.0,10.0,19.0
+Burrata & Basil Pesto Small Sandwich,Starbucks,Food,300.0,14.0,34.0,2.0,11.0
+Cage-Free Eggs & Seasoned Grains Side Salad,Starbucks,Food,360.0,18.0,33.0,3.0,17.0
+Cauliflower Tabbouleh Side Salad,Starbucks,Food,130.0,12.0,7.0,3.0,2.0
+Cubano Sandwich,Starbucks,Food,430.0,23.0,34.0,3.0,21.0
+Farmers' Market Protein Box,Starbucks,Food,470.0,29.0,29.0,4.0,21.0
+Garden Greens & Shaved Parmesan Side Salad,Starbucks,Food,170.0,13.0,9.0,2.0,7.0
+Green Goddess Avocado Salad,Starbucks,Food,620.0,37.0,62.0,10.0,13.0
+Herbed Chicken & Fig Spread Small Sandwich,Starbucks,Food,300.0,8.0,43.0,2.0,19.0
+Honey BBQ Sriracha Chicken Sandwich,Starbucks,Food,360.0,7.0,52.0,3.0,22.0
+Roasted Carrot & Kale Side Salad,Starbucks,Food,440.0,26.0,44.0,7.0,10.0
+Roasted Turkey & Dill Havarti Sandwich,Starbucks,Food,600.0,32.0,47.0,6.0,32.0
+Seared Steak & Cheddar Sandwich,Starbucks,Food,530.0,29.0,44.0,2.0,23.0
+Slow-Roasted Ham & Beecher's Flagship Cheese Small Sandwich,Starbucks,Food,350.0,18.0,31.0,1.0,16.0
+Smoked Mozzarella & Roasted Pepper Sandwich,Starbucks,Food,500.0,28.0,46.0,4.0,18.0
+Turkey & Fire-Roasted Corn Salad,Starbucks,Food,560.0,29.0,53.0,7.0,24.0
+Za'atar Chicken & Lemon Tahini Salad,Starbucks,Food,570.0,23.0,67.0,11.0,27.0
+BBQ Chicken Protein Box,Starbucks,Food,420.0,16.0,49.0,5.0,22.0
+Cheese & Fruit Protein Box,Starbucks,Food,450.0,27.0,34.0,4.0,20.0
+Chicken Wrap Protein Box,Starbucks,Food,460.0,22.0,45.0,4.0,20.0
+Eggs & Cheese Protein Box,Starbucks,Food,460.0,24.0,40.0,5.0,23.0
+PB&J Protein Box,Starbucks,Food,520.0,26.0,53.0,5.0,20.0
+Smoked Turkey Protein Box,Starbucks,Food,360.0,12.0,42.0,5.0,24.0
+Birthday Cake Pop,Starbucks,Food,170.0,9.0,23.0,0.0,1.0
+Chocolate Cake Pop,Starbucks,Food,160.0,8.0,23.0,1.0,2.0
+Chocolate Chip Cookie Dough Cake Pop,Starbucks,Food,180.0,9.0,23.0,0.0,2.0
+Pirate Cake Pop,Starbucks,Food,180.0,9.0,24.0,0.0,1.0
+Bacon Gouda & Egg Breakfast Sandwich,Starbucks,Food,370.0,19.0,32.0,1.0,18.0
+Certified Gluten-Free Breakfast Sandwich,Starbucks,Food,280.0,13.0,18.0,6.0,18.0
+Classic Whole-Grain Oatmeal,Starbucks,Food,160.0,2.5,28.0,4.0,5.0
+Double-Smoked Bacon Cheddar & Egg Sandwich,Starbucks,Food,490.0,27.0,40.0,1.0,21.0
+Ham & Cheese Croissant,Starbucks,Food,320.0,17.0,28.0,1.0,14.0
+Hearty Blueberry Oatmeal,Starbucks,Food,220.0,2.5,43.0,5.0,5.0
+Reduced-Fat Turkey Bacon & Cage Free Egg White Breakfast Sandwich,Starbucks,Food,230.0,6.0,28.0,2.0,16.0
+Sausage Cheddar & Egg Breakfast Sandwich,Starbucks,Food,500.0,28.0,41.0,1.0,15.0
+Seared Steak Egg & Tomatillo Wrap,Starbucks,Food,410.0,18.0,43.0,2.0,21.0
+Slow-Roasted Ham Swiss & Egg Breakfast Sandwich,Starbucks,Food,450.0,23.0,42.0,1.0,24.0
+Sous Vide Egg Bites: Bacon & Gruyere,Starbucks,Food,310.0,22.0,9.0,0.0,19.0
+Sous Vide Egg Bites: Egg White & Red Pepper,Starbucks,Food,170.0,7.0,13.0,1.0,13.0
+Spicy Chorizo  Monterey Jack & Egg Breakfast Sandwich,Starbucks,Food,500.0,30.0,35.0,3.0,26.0
+Spinach Feta & Cage Free Egg White Breakfast Wrap,Starbucks,Food,290.0,10.0,33.0,6.0,19.0
+Ancho Chipotle Chicken Panini,Starbucks,Food,500.0,19.0,57.0,4.0,26.0
+Chicken & Quinoa Protein Bowl with Black Beans and Greens,Starbucks,Food,420.0,17.0,42.0,9.0,27.0
+Chicken Artichoke on Ancient Grain Flatbread,Starbucks,Food,510.0,27.0,37.0,5.0,24.0
+Chicken BLT Salad Sandwich,Starbucks,Food,470.0,25.0,35.0,3.0,21.0
+Egg Salad Sandwich,Starbucks,Food,480.0,27.0,42.0,7.0,16.0
+Homestyle Chicken & Double-Smoked Bacon,Starbucks,Food,480.0,17.0,57.0,3.0,23.0
+Italian-Style Ham & Spicy Salami,Starbucks,Food,480.0,20.0,49.0,3.0,22.0
+Lentils & Vegetable Protein Bowl with Brown Rice,Starbucks,Food,650.0,29.0,80.0,21.0,23.0
+Roasted Tomato & Mozzarella Panini,Starbucks,Food,420.0,18.0,47.0,3.0,11.0
+Turkey & Havarti Sandwich,Starbucks,Food,460.0,21.0,31.0,2.0,29.0
+Turkey Pesto Panini,Starbucks,Food,560.0,23.0,55.0,3.0,34.0
+Berry Trio Yogurt,Starbucks,Food,240.0,2.5,39.0,3.0,14.0
+Fresh Blueberries and Honey Greek Yogurt Parfait,Starbucks,Food,240.0,2.5,42.0,2.0,14.0
+Justin's Chocolate Hazelnut Butter,Starbucks,Food,180.0,14.0,12.0,3.0,4.0
+Justin's Classic Almond Butter,Starbucks,Food,190.0,18.0,6.0,3.0,7.0
+Lemon Chiffon Yogurt,Starbucks,Food,340.0,13.0,38.0,0.0,18.0
+Organic Avocado (Spread),Starbucks,Food,90.0,8.0,5.0,4.0,1.0
+Seasonal Fruit Blend,Starbucks,Food,90.0,0.0,24.0,4.0,1.0
